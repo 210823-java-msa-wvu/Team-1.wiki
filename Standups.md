@@ -13,5 +13,12 @@ Andy- review topics on qc, reviewed spring. plan on continue reviewing notes on 
 
 # Friday
 
+Sylvestre - working on project 1 on all night, having debugging issues also road block. Start scheming angular and go over spring saturday.
+
+Andy - work on portfolio, today planning on finishing portfolio. GO over tour of hero's for angular. Review spring notes. no road blocks.
+
+Jonathan G - Worked on portfolio and subbed. Today going over spring material and work on tour of hero's. No road blocks.
+
+Colby - Subbed my portfolio, plan on fixing bugs. no road blocks
 
 
