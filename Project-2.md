@@ -29,3 +29,20 @@ tables
 
 p2- get everything working in postman
 
+# Wednesday
+
+ Sylvestre - last night finished controllers and services, studied spring, working on p2.  spring and angular
+
+Colby - finished mvc , need to get everything tested from many to one perspective.
+
+Beels - focused on qc. Work on reference table fixed. started on making the navbar for angular. identify how to fix the followers table. 
+
+Jonathan -  worked on p2 mvc structure. studied for qc. working on tour of heroes. 
+
+Andy - studying qc, services and controllers worked. road blocks master spring and angular.
+
+p2- get everything working in post man.
+
+- work on reference table
+- work on navbar
+
