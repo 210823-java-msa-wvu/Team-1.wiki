@@ -46,3 +46,17 @@ p2- get everything working in post man.
 - work on reference table
 - work on navbar
 
+# Thursday
+
+Colby - worked on reference table with Beels. work on demo with spring/ angular. no road blocks - angular. 
+
+Beels - Yesterday worked on p2 and followers table fixed. Confirm with Sylvestre, Today getting started on angular. No road blocks.
+
+Andy - Last night testing post for comments. able to add comments without it being null. worked a bit on portfolio. Understanding spring and angular.
+
+Jonathan - Yesterday, used postman double check all crud functions all works!. yesterday worked on tour of heroes almost done with heroes. Get started on angular. Road blocks - finishing up tour of heroes.
+
+Sylvestre - Yesterday went over spring. Road blocks - postman
+
+Project 2 - build and template, 
+
