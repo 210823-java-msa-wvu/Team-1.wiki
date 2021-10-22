@@ -60,3 +60,31 @@ Sylvestre - Yesterday went over spring. Road blocks - postman
 
 Project 2 - build and template, 
 
+# Friday
+
+Colby - worked on mvc portion of angular but its not working. Continue working on angular, added cors filter. Angular road blocks.
+
+Beels - yesterday worked on navbar components. continue working on other components for angular. How to hook with router.
+
+Andy - Made controllers to implement services. Went through tour of heroes, made some progress. Get started on front end part of angular. no road blocks.
+
+Jonathan - finished tour of heroes, working on login page. no road blocks so far.
+
+Sylvestre - yesterday worked on spring and learned more. Refine on Angular. understanding the fine details on spring and angular.
+
+Project 2 - 
+
+ToDo -
+
+- Login
+
+- Admin 
+
+- login to home page.
+
+- display navbar/ footer
+
+- home page profile section , content section- posts reviews -comments.
+
+weekend coding 11 am CST Saturday.
+
