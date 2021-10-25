@@ -88,3 +88,17 @@ ToDo -
 
 weekend coding 11 am CST Saturday.
 
+Week 2
+
+Colby - worked p2 over the weekend. today continue working what. road blocks none.
+
+Andy - last night and this weekend worked on comments completed. We are able to get individual comment and add post service detail component to where you can view all comments by views. Still working on adding comments. road blocks correct json format with posts. 
+
+Jonathan - made huge progress on login and logout functionality. redirect works too. home page display all posts. add button to home page and opens up a form to make a new post. Road blocks n/a. 
+
+Beels - worked on navbar, work on p2, road blocks - figuring out pull data from the user. continue watching video and look through tour of heroes section.
+
+Sylvestre - caught up on learning angular. road blocks catching up with team.
+
+project 2- user post and other comment. login registration. stretch goals admin and professionals. road blocks is time project 2. 
+
