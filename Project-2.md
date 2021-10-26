@@ -88,8 +88,8 @@ ToDo -
 
 weekend coding 11 am CST Saturday.
 
-Week 2
-
+# Week 2
+ # Monday
 Colby - worked p2 over the weekend. today continue working what. road blocks none.
 
 Andy - last night and this weekend worked on comments completed. We are able to get individual comment and add post service detail component to where you can view all comments by views. Still working on adding comments. road blocks correct json format with posts. 
@@ -101,4 +101,19 @@ Beels - worked on navbar, work on p2, road blocks - figuring out pull data from 
 Sylvestre - caught up on learning angular. road blocks catching up with team.
 
 project 2- user post and other comment. login registration. stretch goals admin and professionals. road blocks is time project 2. 
+
+# Tuesday
+
+Colby - last night worked on figuring out what api to use to pull pictures.
+
+Sylvestre - project 2 worked on navigated technical issues. help out with project. road blocks - time.
+
+Beels - Last night finished navbar - trouble testing. road blocks trouble getting it to render.
+
+Jonathan - yesterday worked on the form for new post did more research on session management. road blocks- none.
+
+Andy - last night worked on like button to be implemented. Almost complete. model like youtube. Issue - after you like it disables, but if you refresh you can re like it. Solution go into db and make a relationship table. road blocks deployment. small issue login page. first login with invalid username and password. 
+
+
+project -2  implementing jenkins and deployment. clean up db to show real data.  identify presentation. fix invalid password and login. have home page redirect to login.
 
